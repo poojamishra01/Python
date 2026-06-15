@@ -1,0 +1,17 @@
+[
+  {
+    "title": "phir hera pheri",
+    "genre": "comedy",
+    "rating": 10
+  },
+  {
+    "title": "golmaal",
+    "genre": "comedy",
+    "rating": 8
+  },
+  {
+    "title": "how to train your dragon",
+    "genre": "animation",
+    "rating": 10
+  }
+]

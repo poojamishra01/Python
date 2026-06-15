@@ -1,0 +1,9 @@
+
+2026-05-29 - 04:52 PM
+I learnt about datetime module in python
+Rating : 5
+__________________________________________________
+2026-05-29 - 04:53 PM
+i learnt about append mode in python
+Rating : 4
+__________________________________________________
