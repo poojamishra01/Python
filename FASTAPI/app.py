@@ -1,6 +1,8 @@
 from fastapi import FastAPI
 from routers.blog_get import router as get_router
 from routers.blog_post import router as post_router
+from db import models
+from db.database import engine
 
 
 
@@ -11,3 +13,5 @@ app.include_router(post_router)
 @app.get("/hello")
 def first_api():
     return {"message" : "Hello Pooja !"}
+
+models.Base.metadata.create_all(engine)
