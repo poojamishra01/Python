@@ -1,3 +1,3 @@
-.evenv
-.vscode
-__pycache__
+.evenv/
+.vscode/
+__pycache__/

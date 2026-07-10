@@ -3,12 +3,15 @@ from routers.blog_get import router as get_router
 from routers.blog_post import router as post_router
 from db import models
 from db.database import engine
+from routers import user
 
 
 
 app = FastAPI()
+
 app.include_router(get_router)
 app.include_router(post_router)
+app.include_router(user.router)
 
 @app.get("/hello")
 def first_api():
